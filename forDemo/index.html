@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vue Mall Demo</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <header class="top-header">
+      <button class="brand" type="button" data-route="home">
+        <span class="brand-mark">VM</span>
+        <span>
+          <strong>Vue Mall</strong>
+          <small>Modern shopping</small>
+        </span>
+      </button>
+      <nav class="nav-links" aria-label="主要導覽">
+        <button type="button" data-route="home">首頁</button>
+        <button type="button" data-route="products">商品</button>
+        <button type="button" data-route="orders">我的訂單</button>
+      </nav>
+      <div id="sessionArea" class="session-area"></div>
+    </header>
+
+    <main id="app" tabindex="-1"></main>
+
+    <button id="demoToggle" class="demo-toggle" type="button" aria-expanded="false" aria-controls="demoArchitecture">
+      DEMO
+    </button>
+
+    <aside id="demoArchitecture" class="demo-architecture" aria-label="Demo 架構圖" hidden>
+      <div class="architecture-header">
+        <strong id="architectureTitle">前後端呼叫架構</strong>
+        <button id="demoClose" class="architecture-close" type="button" aria-label="隱藏架構圖">×</button>
+      </div>
+      <div class="architecture-tabs" role="tablist" aria-label="架構圖類型">
+        <button id="flowTab" class="architecture-tab active" type="button" role="tab" aria-selected="true" aria-controls="flowDiagram">
+          前後端流程
+        </button>
+        <button id="databaseTab" class="architecture-tab" type="button" role="tab" aria-selected="false" aria-controls="databaseDiagram">
+          資料庫架構
+        </button>
+      </div>
+      <div class="architecture-scroll">
+        <img id="flowDiagram" class="architecture-image" src="./架構.png" alt="Vue Mall 前後端呼叫架構流程圖" role="tabpanel">
+        <img id="databaseDiagram" class="architecture-image" src="./db架構.png" alt="Vue Mall 資料庫架構圖" role="tabpanel" hidden>
+      </div>
+    </aside>
+
+    <template id="homeTemplate">
+      <section class="hero-section">
+        <div class="hero-copy">
+          <p class="eyebrow">Vue Mall</p>
+          <h1>為日常生活挑選更好的商品</h1>
+          <p class="hero-text">
+            探索精選商品、快速完成下單，並在會員中心追蹤你的每一筆訂單。
+          </p>
+          <div class="hero-actions">
+            <button class="primary-action" type="button" data-route="products">開始逛商品</button>
+            <button class="secondary-action" type="button" data-route="orders">查看我的訂單</button>
+          </div>
+        </div>
+        <div class="hero-visual" aria-label="精選商品展示">
+          <div class="hero-shoe" aria-hidden="true">S</div>
+          <div class="floating-card">
+            <span>本週精選</span>
+            <strong>快速搜尋與下單</strong>
+          </div>
+        </div>
+      </section>
+      <section class="feature-grid" aria-label="商城特色">
+        <article class="feature-item">
+          <span class="feature-number">01</span>
+          <h2>商品瀏覽</h2>
+          <p>用分類、價格與排序快速找到想買的商品。</p>
+        </article>
+        <article class="feature-item">
+          <span class="feature-number">02</span>
+          <h2>會員購買</h2>
+          <p>登入後即可建立訂單，頁面重新整理也會保留登入狀態。</p>
+        </article>
+        <article class="feature-item">
+          <span class="feature-number">03</span>
+          <h2>訂單追蹤</h2>
+          <p>在我的訂單頁查看購買時間、數量與金額。</p>
+        </article>
+      </section>
+    </template>
+
+    <script src="./app.js"></script>
+  </body>
+</html>

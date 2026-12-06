@@ -20,6 +20,7 @@
 
 <script>
 import { store } from '@/store'; // 直接從 Vuex 存儲文件中導入 store
+import { normalizeMember } from '@/api/members';
 export default {
   data() {
     return {
@@ -69,7 +70,7 @@ export default {
         // Pass the user data as props to the next component
         //this.$emit('userData', userData);
         // console.log(userData);
-        store.dispatch('loginUser', userData);
+        store.dispatch('loginUser', normalizeMember(userData));
         // console.log('下面是全域');
         // console.log(this.$store.state.user);
         // console.log(this.$store.state.user.userName);

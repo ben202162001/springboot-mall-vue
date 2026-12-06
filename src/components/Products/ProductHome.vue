@@ -1,16 +1,12 @@
 <!-- ProductHome.vue -->
 <template>
-    <div>
-      <VueHome />
-      <FindProducts />
-    </div>
+  <FindProducts />
 </template>
   
-  <script setup>
-  import FindProducts from './FindProducts.vue'; 
-  import VueHome from '../VueHome.vue'; 
-  </script>
+<script setup>
+import FindProducts from './FindProducts.vue';
+</script>
   
-  <style scoped>
-  </style>
+<style scoped>
+</style>
   

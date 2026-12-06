@@ -1,8 +1,5 @@
 <!-- OrderHome.vue -->
 <template>
-  <div>
-    <VueHome />
-  </div>
   <div class="centered-content">
     <div>
       <p v-if="loading">加载中...</p>
@@ -58,7 +55,6 @@
 </template>
 
 <script setup>
-import VueHome from '../VueHome.vue';
 import { ref, onMounted } from 'vue';
 import { useRoute } from 'vue-router';
 import { store } from '@/store'; // 直接從 Vuex 存儲文件中導入 store

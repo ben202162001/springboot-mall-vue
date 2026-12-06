@@ -6,6 +6,8 @@ import AccountLogin from '../components/Accounts/AccountLogin.vue';
 import OrderHome from '../components/PurchaseOrder/OrderHome.vue';
 import FirstPage from '../components/FirstPage.vue';
 import AccountOrders from '../components/Accounts/AccountOrders.vue';
+import AccountRegister from '../components/Accounts/AccountRegister.vue';
+import AccountProfile from '../components/Accounts/AccountProfile.vue';
 console.log("index.js from 路由器")
 const routes = [
   {
@@ -34,6 +36,16 @@ const routes = [
     path: '/members/:PhoneNumber/orders',
     name: 'AccountOrders',
     component: AccountOrders // 將路由設定為接收 PhoneNumber 參數
+  },
+  {
+    path: '/register',
+    name: 'Register',
+    component: AccountRegister
+  },
+  {
+    path: '/members/profile',
+    name: 'AccountProfile',
+    component: AccountProfile
   }
 
 ];
